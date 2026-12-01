@@ -1,0 +1,46 @@
+{
+  "slug": "peletbox",
+  "name": "PELETBOX",
+  "wordmark": "PELETBOX",
+  "domain": "peletbox.com",
+  "instagram": null,
+  "logo": "brands/peletbox/logo.png",
+  "motif": "spark",
+  "tone": "enerjik, net, pratik",
+  "fonts": {
+    "display": {
+      "family": "Instrument Serif",
+      "pkg": "instrument-serif",
+      "weights": [
+        400
+      ]
+    },
+    "body": {
+      "family": "Instrument Sans",
+      "pkg": "instrument-sans",
+      "weights": [
+        500,
+        600,
+        700
+      ]
+    }
+  },
+  "colors": {
+    "dark": "#111111",
+    "dark2": "#262626",
+    "light": "#F1EDE8",
+    "light2": "#FFFFFF",
+    "primary": "#FF6500",
+    "accent": "#FF8A3D",
+    "textOnLight": "#111111",
+    "textOnDark": "#FFFFFF",
+    "muted": "#8A8A85"
+  },
+  "grade": {
+    "contrast": 1.08,
+    "saturate": 1.1,
+    "brightness": 1.0,
+    "sepia": 0.0
+  },
+  "cta": "Hemen sipariş ver"
+}

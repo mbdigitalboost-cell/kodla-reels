@@ -1,0 +1,96 @@
+{
+  "brand": "zephira",
+  "mode": "voice",
+  "script": "Uzaktan bakan, gerçek yılan sanıyor. Piton desenli esnek örgüsü, her hareketinde canlanıyor. Sadece on iki buçuk gram; gün boyu hissetmezsin bile. Altı renk var, her birini ayrı seçebilirsin. Üç al, iki öde: bin dokuz yüz doksan dokuz lira. Zephira'da şimdi keşfet.",
+  "voice": {
+    "voiceId": "dDcfsSsiSzmphdMGCECb",
+    "model": "eleven_multilingual_v2",
+    "usedVoiceId": "TX3LPaxmHKxFdv7VOQHJ"
+  },
+  "captions": {
+    "enabled": true
+  },
+  "music": null,
+  "scenes": [
+    {
+      "type": "TextOnMedia",
+      "sentence": 0,
+      "props": {
+        "src": "videos/zephira-test/media/zephira-klasik-piton-2.jpg",
+        "headline": "Uzaktan bakan *gerçek* sanıyor",
+        "kenBurns": "in",
+        "strength": 0.14
+      }
+    },
+    {
+      "type": "ProductZoom",
+      "sentence": 1,
+      "tone": "dark",
+      "transition": "wipe",
+      "props": {
+        "image": "videos/zephira-test/media/zephira-klasik-piton-1.jpg",
+        "kenBurns": "in",
+        "callouts": [
+          {
+            "x": 300,
+            "y": 760,
+            "label": "Piton deseni"
+          },
+          {
+            "x": 760,
+            "y": 1060,
+            "label": "Esnek örgü"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Stat",
+      "sentence": 2,
+      "transition": "zoom",
+      "props": {
+        "value": 12.6,
+        "decimals": 1,
+        "suffix": " g",
+        "label": "Gün boyu *hafif*",
+        "image": "videos/zephira-test/media/zephira-klasik-piton-2.jpg"
+      }
+    },
+    {
+      "type": "Collage",
+      "sentence": 3,
+      "transition": "flash",
+      "props": {
+        "title": "6 renk",
+        "items": [
+          "videos/zephira-test/media/zephira-kizil-piton-1.jpg",
+          "videos/zephira-test/media/zephira-zumrut-1.jpg",
+          "videos/zephira-test/media/zephira-gece-mavisi-1.jpg",
+          "videos/zephira-test/media/zephira-tum-renkler.jpg"
+        ]
+      }
+    },
+    {
+      "type": "PriceOffer",
+      "sentence": 4,
+      "transition": "slideUp",
+      "props": {
+        "badge": "3 al 2 öde",
+        "oldPrice": "2.997",
+        "newPrice": "1.999",
+        "note": "Ücretsiz kargo · Kapıda ödeme",
+        "image": "videos/zephira-test/media/zephira-6-renk.jpg"
+      }
+    },
+    {
+      "type": "CTA",
+      "sentence": 5,
+      "transition": "fade",
+      "props": {
+        "sub": "Koleksiyonu *keşfet*",
+        "image": "videos/zephira-test/media/zephira-gece-mavisi-1.jpg"
+      }
+    }
+  ],
+  "voiceover": "videos/zephira-test/voiceover.mp3"
+}

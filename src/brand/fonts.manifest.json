@@ -1,0 +1,278 @@
+[
+ {
+  "family": "DM Serif Display",
+  "weight": 400,
+  "subset": "latin",
+  "file": "fonts/dm-serif-display-latin-400-normal.woff2"
+ },
+ {
+  "family": "DM Serif Display",
+  "weight": 400,
+  "subset": "latin-ext",
+  "file": "fonts/dm-serif-display-latin-ext-400-normal.woff2"
+ },
+ {
+  "family": "Inter",
+  "weight": 500,
+  "subset": "latin",
+  "file": "fonts/inter-latin-500-normal.woff2"
+ },
+ {
+  "family": "Inter",
+  "weight": 500,
+  "subset": "latin-ext",
+  "file": "fonts/inter-latin-ext-500-normal.woff2"
+ },
+ {
+  "family": "Inter",
+  "weight": 700,
+  "subset": "latin",
+  "file": "fonts/inter-latin-700-normal.woff2"
+ },
+ {
+  "family": "Inter",
+  "weight": 700,
+  "subset": "latin-ext",
+  "file": "fonts/inter-latin-ext-700-normal.woff2"
+ },
+ {
+  "family": "Inter",
+  "weight": 800,
+  "subset": "latin",
+  "file": "fonts/inter-latin-800-normal.woff2"
+ },
+ {
+  "family": "Inter",
+  "weight": 800,
+  "subset": "latin-ext",
+  "file": "fonts/inter-latin-ext-800-normal.woff2"
+ },
+ {
+  "family": "Inter",
+  "weight": 900,
+  "subset": "latin",
+  "file": "fonts/inter-latin-900-normal.woff2"
+ },
+ {
+  "family": "Inter",
+  "weight": 900,
+  "subset": "latin-ext",
+  "file": "fonts/inter-latin-ext-900-normal.woff2"
+ },
+ {
+  "family": "Nunito",
+  "weight": 800,
+  "subset": "latin",
+  "file": "fonts/nunito-latin-800-normal.woff2"
+ },
+ {
+  "family": "Nunito",
+  "weight": 800,
+  "subset": "latin-ext",
+  "file": "fonts/nunito-latin-ext-800-normal.woff2"
+ },
+ {
+  "family": "Nunito",
+  "weight": 900,
+  "subset": "latin",
+  "file": "fonts/nunito-latin-900-normal.woff2"
+ },
+ {
+  "family": "Nunito",
+  "weight": 900,
+  "subset": "latin-ext",
+  "file": "fonts/nunito-latin-ext-900-normal.woff2"
+ },
+ {
+  "family": "Quicksand",
+  "weight": 500,
+  "subset": "latin",
+  "file": "fonts/quicksand-latin-500-normal.woff2"
+ },
+ {
+  "family": "Quicksand",
+  "weight": 500,
+  "subset": "latin-ext",
+  "file": "fonts/quicksand-latin-ext-500-normal.woff2"
+ },
+ {
+  "family": "Quicksand",
+  "weight": 700,
+  "subset": "latin",
+  "file": "fonts/quicksand-latin-700-normal.woff2"
+ },
+ {
+  "family": "Quicksand",
+  "weight": 700,
+  "subset": "latin-ext",
+  "file": "fonts/quicksand-latin-ext-700-normal.woff2"
+ },
+ {
+  "family": "Instrument Serif",
+  "weight": 400,
+  "subset": "latin",
+  "file": "fonts/instrument-serif-latin-400-normal.woff2"
+ },
+ {
+  "family": "Instrument Serif",
+  "weight": 400,
+  "subset": "latin-ext",
+  "file": "fonts/instrument-serif-latin-ext-400-normal.woff2"
+ },
+ {
+  "family": "Instrument Sans",
+  "weight": 500,
+  "subset": "latin",
+  "file": "fonts/instrument-sans-latin-500-normal.woff2"
+ },
+ {
+  "family": "Instrument Sans",
+  "weight": 500,
+  "subset": "latin-ext",
+  "file": "fonts/instrument-sans-latin-ext-500-normal.woff2"
+ },
+ {
+  "family": "Instrument Sans",
+  "weight": 600,
+  "subset": "latin",
+  "file": "fonts/instrument-sans-latin-600-normal.woff2"
+ },
+ {
+  "family": "Instrument Sans",
+  "weight": 600,
+  "subset": "latin-ext",
+  "file": "fonts/instrument-sans-latin-ext-600-normal.woff2"
+ },
+ {
+  "family": "Instrument Sans",
+  "weight": 700,
+  "subset": "latin",
+  "file": "fonts/instrument-sans-latin-700-normal.woff2"
+ },
+ {
+  "family": "Instrument Sans",
+  "weight": 700,
+  "subset": "latin-ext",
+  "file": "fonts/instrument-sans-latin-ext-700-normal.woff2"
+ },
+ {
+  "family": "Barlow Condensed",
+  "weight": 700,
+  "subset": "latin",
+  "file": "fonts/barlow-condensed-latin-700-normal.woff2"
+ },
+ {
+  "family": "Barlow Condensed",
+  "weight": 700,
+  "subset": "latin-ext",
+  "file": "fonts/barlow-condensed-latin-ext-700-normal.woff2"
+ },
+ {
+  "family": "Barlow Condensed",
+  "weight": 800,
+  "subset": "latin",
+  "file": "fonts/barlow-condensed-latin-800-normal.woff2"
+ },
+ {
+  "family": "Barlow Condensed",
+  "weight": 800,
+  "subset": "latin-ext",
+  "file": "fonts/barlow-condensed-latin-ext-800-normal.woff2"
+ },
+ {
+  "family": "Barlow Condensed",
+  "weight": 900,
+  "subset": "latin",
+  "file": "fonts/barlow-condensed-latin-900-normal.woff2"
+ },
+ {
+  "family": "Barlow Condensed",
+  "weight": 900,
+  "subset": "latin-ext",
+  "file": "fonts/barlow-condensed-latin-ext-900-normal.woff2"
+ },
+ {
+  "family": "Playfair Display",
+  "weight": 600,
+  "subset": "latin",
+  "file": "fonts/playfair-display-latin-600-normal.woff2"
+ },
+ {
+  "family": "Playfair Display",
+  "weight": 600,
+  "subset": "latin-ext",
+  "file": "fonts/playfair-display-latin-ext-600-normal.woff2"
+ },
+ {
+  "family": "Playfair Display",
+  "weight": 800,
+  "subset": "latin",
+  "file": "fonts/playfair-display-latin-800-normal.woff2"
+ },
+ {
+  "family": "Playfair Display",
+  "weight": 800,
+  "subset": "latin-ext",
+  "file": "fonts/playfair-display-latin-ext-800-normal.woff2"
+ },
+ {
+  "family": "Playfair Display",
+  "weight": 900,
+  "subset": "latin",
+  "file": "fonts/playfair-display-latin-900-normal.woff2"
+ },
+ {
+  "family": "Playfair Display",
+  "weight": 900,
+  "subset": "latin-ext",
+  "file": "fonts/playfair-display-latin-ext-900-normal.woff2"
+ },
+ {
+  "family": "Montserrat",
+  "weight": 500,
+  "subset": "latin",
+  "file": "fonts/montserrat-latin-500-normal.woff2"
+ },
+ {
+  "family": "Montserrat",
+  "weight": 500,
+  "subset": "latin-ext",
+  "file": "fonts/montserrat-latin-ext-500-normal.woff2"
+ },
+ {
+  "family": "Montserrat",
+  "weight": 700,
+  "subset": "latin",
+  "file": "fonts/montserrat-latin-700-normal.woff2"
+ },
+ {
+  "family": "Montserrat",
+  "weight": 700,
+  "subset": "latin-ext",
+  "file": "fonts/montserrat-latin-ext-700-normal.woff2"
+ },
+ {
+  "family": "Montserrat",
+  "weight": 800,
+  "subset": "latin",
+  "file": "fonts/montserrat-latin-800-normal.woff2"
+ },
+ {
+  "family": "Montserrat",
+  "weight": 800,
+  "subset": "latin-ext",
+  "file": "fonts/montserrat-latin-ext-800-normal.woff2"
+ },
+ {
+  "family": "Montserrat",
+  "weight": 900,
+  "subset": "latin",
+  "file": "fonts/montserrat-latin-900-normal.woff2"
+ },
+ {
+  "family": "Montserrat",
+  "weight": 900,
+  "subset": "latin-ext",
+  "file": "fonts/montserrat-latin-ext-900-normal.woff2"
+ }
+]

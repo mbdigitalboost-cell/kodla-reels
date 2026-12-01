@@ -1,0 +1,131 @@
+{
+  "brand": "zephira",
+  "mode": "edit",
+  "captions": {
+    "enabled": false
+  },
+  "music": {
+    "src": "videos/zephira-edit/music.mp3",
+    "volume": 0.9,
+    "duckTo": 0.15
+  },
+  "scenes": [
+    {
+      "type": "TextOnMedia",
+      "beats": 4,
+      "transition": "cut",
+      "props": {
+        "src": "videos/zephira-edit/media/zephira-klasik-piton-2.jpg",
+        "headline": "Uzaktan bakan *gerçek* sanıyor",
+        "kenBurns": "in",
+        "strength": 0.14
+      }
+    },
+    {
+      "type": "MediaFull",
+      "beats": 2,
+      "transition": "zoom",
+      "props": {
+        "src": "videos/zephira-edit/media/zephira-klip-mankende.mp4",
+        "kenBurns": "in",
+        "strength": 0.12,
+        "overlayText": "Piton deseni"
+      }
+    },
+    {
+      "type": "MediaFull",
+      "beats": 2,
+      "transition": "cut",
+      "props": {
+        "src": "videos/zephira-edit/media/zephira-klasik-piton-1.jpg",
+        "kenBurns": "left",
+        "strength": 0.12,
+        "overlayText": "6 renk"
+      }
+    },
+    {
+      "type": "MediaFull",
+      "beats": 2,
+      "transition": "cut",
+      "props": {
+        "src": "videos/zephira-edit/media/zephira-kizil-piton-1.jpg",
+        "kenBurns": "out",
+        "strength": 0.12,
+        "overlayText": "Sadece 12,6 gram"
+      }
+    },
+    {
+      "type": "MediaFull",
+      "beats": 1,
+      "transition": "cut",
+      "props": {
+        "src": "videos/zephira-edit/media/zephira-zumrut-1.jpg",
+        "kenBurns": "right",
+        "strength": 0.12
+      }
+    },
+    {
+      "type": "Collage",
+      "beats": 4,
+      "transition": "flash",
+      "props": {
+        "items": [
+          "videos/zephira-edit/media/zephira-klasik-piton-2.jpg",
+          "videos/zephira-edit/media/zephira-klasik-piton-1.jpg",
+          "videos/zephira-edit/media/zephira-kizil-piton-1.jpg",
+          "videos/zephira-edit/media/zephira-zumrut-1.jpg"
+        ],
+        "title": "3 al 2 öde"
+      }
+    },
+    {
+      "type": "MediaFull",
+      "beats": 2,
+      "transition": "zoom",
+      "props": {
+        "src": "videos/zephira-edit/media/zephira-gece-mavisi-1.jpg",
+        "kenBurns": "up",
+        "strength": 0.12
+      }
+    },
+    {
+      "type": "MediaFull",
+      "beats": 2,
+      "transition": "cut",
+      "props": {
+        "src": "videos/zephira-edit/media/zephira-renkler-flatlay.jpg",
+        "kenBurns": "in",
+        "strength": 0.12
+      }
+    },
+    {
+      "type": "MediaFull",
+      "beats": 2,
+      "transition": "flash",
+      "props": {
+        "src": "videos/zephira-edit/media/zephira-tum-renkler.jpg",
+        "kenBurns": "left",
+        "strength": 0.12
+      }
+    },
+    {
+      "type": "MediaFull",
+      "beats": 1,
+      "transition": "cut",
+      "props": {
+        "src": "videos/zephira-edit/media/zephira-6-renk.jpg",
+        "kenBurns": "out",
+        "strength": 0.12
+      }
+    },
+    {
+      "type": "CTA",
+      "beats": 6,
+      "transition": "fade",
+      "props": {
+        "sub": "Koleksiyonu *keşfet*",
+        "image": "videos/zephira-edit/media/zephira-klasik-piton-2.jpg"
+      }
+    }
+  ]
+}

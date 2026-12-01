@@ -1,0 +1,49 @@
+{
+  "slug": "tinypuffy",
+  "name": "TinyPuffy",
+  "wordmark": "tinypuffy",
+  "domain": "tinypuffy.com",
+  "instagram": "tiny.puffy",
+  "logo": null,
+  "motif": "heart",
+  "tone": "tatlı, eğlenceli, enerjik",
+  "fonts": {
+    "display": {
+      "family": "Barlow Condensed",
+      "pkg": "barlow-condensed",
+      "weights": [
+        700,
+        800,
+        900
+      ]
+    },
+    "body": {
+      "family": "Inter",
+      "pkg": "inter",
+      "weights": [
+        500,
+        700,
+        800,
+        900
+      ]
+    }
+  },
+  "colors": {
+    "dark": "#493B40",
+    "dark2": "#323E48",
+    "light": "#FFFAFB",
+    "light2": "#FFF0F5",
+    "primary": "#E889A3",
+    "accent": "#FFC2D3",
+    "textOnLight": "#493B40",
+    "textOnDark": "#FFFFFF",
+    "muted": "#9C8A90"
+  },
+  "grade": {
+    "contrast": 1.03,
+    "saturate": 1.12,
+    "brightness": 1.03,
+    "sepia": 0.0
+  },
+  "cta": "Şimdi sahiplen"
+}

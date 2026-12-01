@@ -6,5 +6,6 @@ dist
 # Ignore the output video from Git but not videos you import into src/.
 out
 out/
-public/voiceover.mp3
-public/captions.json
+public/videos/*/media/*.mp4
+public/videos/*/media/*.mov
+__pycache__/

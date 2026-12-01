@@ -1,0 +1,47 @@
+{
+  "slug": "vellora",
+  "name": "Vellora",
+  "wordmark": "VELLORA",
+  "domain": "vellorashoptr.com",
+  "instagram": "vellora.shopp.35",
+  "logo": null,
+  "motif": "star",
+  "tone": "şık, güven veren",
+  "fonts": {
+    "display": {
+      "family": "DM Serif Display",
+      "pkg": "dm-serif-display",
+      "weights": [
+        400
+      ]
+    },
+    "body": {
+      "family": "Inter",
+      "pkg": "inter",
+      "weights": [
+        500,
+        700,
+        800,
+        900
+      ]
+    }
+  },
+  "colors": {
+    "dark": "#16130F",
+    "dark2": "#1C1916",
+    "light": "#F7F4EF",
+    "light2": "#F5F2EC",
+    "primary": "#B0832F",
+    "accent": "#D9B776",
+    "textOnLight": "#16130F",
+    "textOnDark": "#F7F4EF",
+    "muted": "#77736D"
+  },
+  "grade": {
+    "contrast": 1.06,
+    "saturate": 1.0,
+    "brightness": 1.0,
+    "sepia": 0.05
+  },
+  "cta": "Şimdi keşfet"
+}

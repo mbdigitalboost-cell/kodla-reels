@@ -1,0 +1,47 @@
+{
+  "slug": "floriva",
+  "name": "Floriva",
+  "wordmark": "FLORİVA",
+  "domain": "florivatr.com",
+  "instagram": "floriva.com.tr",
+  "logo": null,
+  "motif": "flower",
+  "tone": "zarif, sıcak, hediyelik",
+  "fonts": {
+    "display": {
+      "family": "DM Serif Display",
+      "pkg": "dm-serif-display",
+      "weights": [
+        400
+      ]
+    },
+    "body": {
+      "family": "Inter",
+      "pkg": "inter",
+      "weights": [
+        500,
+        700,
+        800,
+        900
+      ]
+    }
+  },
+  "colors": {
+    "dark": "#2E1520",
+    "dark2": "#241419",
+    "light": "#FFF8F6",
+    "light2": "#FCE8EC",
+    "primary": "#B8577A",
+    "accent": "#E9A6BC",
+    "textOnLight": "#2E1520",
+    "textOnDark": "#FFF8F6",
+    "muted": "#8C6B76"
+  },
+  "grade": {
+    "contrast": 1.04,
+    "saturate": 1.08,
+    "brightness": 1.02,
+    "sepia": 0.04
+  },
+  "cta": "Şimdi keşfet"
+}

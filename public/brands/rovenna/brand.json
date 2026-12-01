@@ -1,0 +1,47 @@
+{
+  "slug": "rovenna",
+  "name": "Rovenna",
+  "wordmark": "ROVENNA",
+  "domain": "rovennatr.com",
+  "instagram": null,
+  "logo": null,
+  "motif": "flower",
+  "tone": "modern, zarif",
+  "fonts": {
+    "display": {
+      "family": "Inter",
+      "pkg": "inter",
+      "weights": [
+        800,
+        900
+      ]
+    },
+    "body": {
+      "family": "Inter",
+      "pkg": "inter",
+      "weights": [
+        500,
+        700,
+        800
+      ]
+    }
+  },
+  "colors": {
+    "dark": "#1E0F17",
+    "dark2": "#5B1A33",
+    "light": "#FFFFFF",
+    "light2": "#F6E9EE",
+    "primary": "#C2577A",
+    "accent": "#F0B6C9",
+    "textOnLight": "#1E0F17",
+    "textOnDark": "#FFFFFF",
+    "muted": "#9A8088"
+  },
+  "grade": {
+    "contrast": 1.05,
+    "saturate": 1.06,
+    "brightness": 1.0,
+    "sepia": 0.0
+  },
+  "cta": "Şimdi keşfet"
+}

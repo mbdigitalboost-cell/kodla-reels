@@ -1,11 +1,11 @@
 import React from "react";
-import { COLORS } from "./palette";
+import { useBrand } from "../brand/BrandContext";
 
 // Stilize çiçek desenli termos (SVG, kodla çizilmiş)
-export const Flower: React.FC<{ size?: number; color?: string; center?: string }> = ({
+export const Flower: React.FC<{ size?: number; color: string; center: string }> = ({
   size = 60,
-  color = COLORS.blush,
-  center = COLORS.gold,
+  color,
+  center,
 }) => (
   <svg width={size} height={size} viewBox="0 0 100 100">
     {[0, 60, 120, 180, 240, 300].map((deg) => (
@@ -25,19 +25,27 @@ export const Flower: React.FC<{ size?: number; color?: string; center?: string }
 );
 
 export const Thermos: React.FC<{ height?: number }> = ({ height = 760 }) => {
+  const b = useBrand();
+  const COLORS = {
+    cream: b.colors.light,
+    green: b.colors.dark2,
+    blush: b.colors.accent,
+    blushDeep: b.colors.primary,
+    gold: b.colors.primary,
+  };
   const w = height * 0.42;
   return (
     <svg width={w} height={height} viewBox="0 0 210 500">
       <defs>
         <linearGradient id="body" x1="0" y1="0" x2="1" y2="0">
-          <stop offset="0" stopColor="#FBF6EC" />
+          <stop offset="0" stopColor="#FFFFFF" />
           <stop offset="0.5" stopColor={COLORS.cream} />
-          <stop offset="1" stopColor="#E8DEC9" />
+          <stop offset="1" stopColor={b.colors.light2} />
         </linearGradient>
         <linearGradient id="cap" x1="0" y1="0" x2="1" y2="0">
-          <stop offset="0" stopColor="#3A5A44" />
+          <stop offset="0" stopColor={b.colors.dark2} />
           <stop offset="0.5" stopColor={COLORS.green} />
-          <stop offset="1" stopColor="#1A2E21" />
+          <stop offset="1" stopColor={b.colors.dark} />
         </linearGradient>
         <clipPath id="bodyClip">
           <rect x={25} y={95} width={160} height={385} rx={34} />
@@ -63,7 +71,7 @@ export const Thermos: React.FC<{ height?: number }> = ({ height = 760 }) => {
               {[0, 60, 120, 180, 240, 300].map((deg) => (
                 <ellipse key={deg} cx={50} cy={28} rx={14} ry={22} fill={String(c)} transform={`rotate(${deg} 50 50)`} />
               ))}
-              <circle cx={50} cy={50} r={11} fill={COLORS.gold} />
+              <circle cx={50} cy={50} r={11} fill={b.colors.light2} />
             </g>
           </g>
         ))}
@@ -79,8 +87,8 @@ export const Thermos: React.FC<{ height?: number }> = ({ height = 760 }) => {
       {/* parlama */}
       <rect x={40} y={110} width={16} height={350} rx={8} fill="#FFFFFF" opacity={0.35} />
       {/* marka */}
-      <text x={105} y={475} textAnchor="middle" fontFamily="Montserrat" fontWeight={800} fontSize={21} letterSpacing={4} fill={COLORS.green}>
-        FLORİVA
+      <text x={105} y={475} textAnchor="middle" fontFamily={b.fonts.body.family} fontWeight={800} fontSize={21} letterSpacing={4} fill={COLORS.green}>
+        {b.wordmark}
       </text>
     </svg>
   );

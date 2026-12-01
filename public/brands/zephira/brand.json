@@ -1,0 +1,49 @@
+{
+  "slug": "zephira",
+  "name": "Zephira",
+  "wordmark": "ZEPHIRA",
+  "domain": "zephiratr.com",
+  "instagram": null,
+  "logo": null,
+  "motif": "snake",
+  "tone": "lüks, gizemli, iddialı",
+  "fonts": {
+    "display": {
+      "family": "Playfair Display",
+      "pkg": "playfair-display",
+      "weights": [
+        600,
+        800,
+        900
+      ]
+    },
+    "body": {
+      "family": "Montserrat",
+      "pkg": "montserrat",
+      "weights": [
+        500,
+        700,
+        800,
+        900
+      ]
+    }
+  },
+  "colors": {
+    "dark": "#0B0A09",
+    "dark2": "#1A1712",
+    "light": "#F2EBDD",
+    "light2": "#E8DCC4",
+    "primary": "#C9A35A",
+    "accent": "#E2C68C",
+    "textOnLight": "#0B0A09",
+    "textOnDark": "#F2EBDD",
+    "muted": "#8A6A2C"
+  },
+  "grade": {
+    "contrast": 1.1,
+    "saturate": 0.95,
+    "brightness": 0.98,
+    "sepia": 0.08
+  },
+  "cta": "Koleksiyonu keşfet"
+}

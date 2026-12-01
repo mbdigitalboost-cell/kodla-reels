@@ -1,0 +1,46 @@
+{
+  "slug": "lumipuf",
+  "name": "LumiPuf",
+  "wordmark": "LumiPuf",
+  "domain": "lumipuf.com",
+  "instagram": null,
+  "logo": "brands/lumipuf/logo.png",
+  "motif": "heart",
+  "tone": "sevimli, renkli, neşeli",
+  "fonts": {
+    "display": {
+      "family": "Nunito",
+      "pkg": "nunito",
+      "weights": [
+        800,
+        900
+      ]
+    },
+    "body": {
+      "family": "Quicksand",
+      "pkg": "quicksand",
+      "weights": [
+        500,
+        700
+      ]
+    }
+  },
+  "colors": {
+    "dark": "#3E2C33",
+    "dark2": "#4A3540",
+    "light": "#FFF6F3",
+    "light2": "#FBE9E6",
+    "primary": "#E06C93",
+    "accent": "#9C8CFF",
+    "textOnLight": "#3E2C33",
+    "textOnDark": "#FFFFFF",
+    "muted": "#A08A92"
+  },
+  "grade": {
+    "contrast": 1.03,
+    "saturate": 1.15,
+    "brightness": 1.04,
+    "sepia": 0.0
+  },
+  "cta": "Hemen keşfet"
+}

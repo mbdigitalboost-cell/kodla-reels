@@ -1,0 +1,295 @@
+[
+ {
+  "text": "Uzaktan",
+  "startMs": 0.0,
+  "endMs": 511.0,
+  "timestampMs": 255.5,
+  "confidence": 1
+ },
+ {
+  "text": " bakan",
+  "startMs": 569.0,
+  "endMs": 1045.0,
+  "timestampMs": 807.0,
+  "confidence": 1
+ },
+ {
+  "text": " gerçek",
+  "startMs": 1219.0,
+  "endMs": 1660.0,
+  "timestampMs": 1439.5,
+  "confidence": 1
+ },
+ {
+  "text": " yılan",
+  "startMs": 1718.0,
+  "endMs": 1950.0,
+  "timestampMs": 1834.0,
+  "confidence": 1
+ },
+ {
+  "text": " sanıyor",
+  "startMs": 2020.0,
+  "endMs": 2531.0,
+  "timestampMs": 2275.5,
+  "confidence": 1,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Piton",
+  "startMs": 2856.0,
+  "endMs": 3204.0,
+  "timestampMs": 3030.0,
+  "confidence": 1
+ },
+ {
+  "text": " desenli",
+  "startMs": 3274.0,
+  "endMs": 3715.0,
+  "timestampMs": 3494.5,
+  "confidence": 1
+ },
+ {
+  "text": " esnek",
+  "startMs": 3785.0,
+  "endMs": 4098.0,
+  "timestampMs": 3941.5,
+  "confidence": 1
+ },
+ {
+  "text": " örgüsü",
+  "startMs": 4168.0,
+  "endMs": 4760.0,
+  "timestampMs": 4464.0,
+  "confidence": 1
+ },
+ {
+  "text": " her",
+  "startMs": 4934.0,
+  "endMs": 5097.0,
+  "timestampMs": 5015.5,
+  "confidence": 1
+ },
+ {
+  "text": " hareketinde",
+  "startMs": 5155.0,
+  "endMs": 5689.0,
+  "timestampMs": 5422.0,
+  "confidence": 1
+ },
+ {
+  "text": " canlanıyor",
+  "startMs": 5747.0,
+  "endMs": 6397.0,
+  "timestampMs": 6072.0,
+  "confidence": 1,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Sadece",
+  "startMs": 6641.0,
+  "endMs": 7105.0,
+  "timestampMs": 6873.0,
+  "confidence": 1
+ },
+ {
+  "text": " on",
+  "startMs": 7187.0,
+  "endMs": 7303.0,
+  "timestampMs": 7245.0,
+  "confidence": 1
+ },
+ {
+  "text": " iki",
+  "startMs": 7349.0,
+  "endMs": 7465.0,
+  "timestampMs": 7407.0,
+  "confidence": 1
+ },
+ {
+  "text": " buçuk",
+  "startMs": 7500.0,
+  "endMs": 7744.0,
+  "timestampMs": 7622.0,
+  "confidence": 1
+ },
+ {
+  "text": " gram",
+  "startMs": 7790.0,
+  "endMs": 8173.0,
+  "timestampMs": 7981.5,
+  "confidence": 1
+ },
+ {
+  "text": " gün",
+  "startMs": 8382.0,
+  "endMs": 8568.0,
+  "timestampMs": 8475.0,
+  "confidence": 1
+ },
+ {
+  "text": " boyu",
+  "startMs": 8615.0,
+  "endMs": 8812.0,
+  "timestampMs": 8713.5,
+  "confidence": 1
+ },
+ {
+  "text": " hissetmezsin",
+  "startMs": 8858.0,
+  "endMs": 9520.0,
+  "timestampMs": 9189.0,
+  "confidence": 1
+ },
+ {
+  "text": " bile",
+  "startMs": 9555.0,
+  "endMs": 9880.0,
+  "timestampMs": 9717.5,
+  "confidence": 1,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Altı",
+  "startMs": 10263.0,
+  "endMs": 10565.0,
+  "timestampMs": 10414.0,
+  "confidence": 1
+ },
+ {
+  "text": " renk",
+  "startMs": 10600.0,
+  "endMs": 10774.0,
+  "timestampMs": 10687.0,
+  "confidence": 1
+ },
+ {
+  "text": " var",
+  "startMs": 10820.0,
+  "endMs": 11157.0,
+  "timestampMs": 10988.5,
+  "confidence": 1
+ },
+ {
+  "text": " her",
+  "startMs": 11366.0,
+  "endMs": 11552.0,
+  "timestampMs": 11459.0,
+  "confidence": 1
+ },
+ {
+  "text": " birini",
+  "startMs": 11622.0,
+  "endMs": 11865.0,
+  "timestampMs": 11743.5,
+  "confidence": 1
+ },
+ {
+  "text": " ayrı",
+  "startMs": 11923.0,
+  "endMs": 12167.0,
+  "timestampMs": 12045.0,
+  "confidence": 1
+ },
+ {
+  "text": " seçebilirsin",
+  "startMs": 12202.0,
+  "endMs": 12992.0,
+  "timestampMs": 12597.0,
+  "confidence": 1,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Üç",
+  "startMs": 13317.0,
+  "endMs": 13479.0,
+  "timestampMs": 13398.0,
+  "confidence": 1
+ },
+ {
+  "text": " al",
+  "startMs": 13560.0,
+  "endMs": 13909.0,
+  "timestampMs": 13734.5,
+  "confidence": 1
+ },
+ {
+  "text": " iki",
+  "startMs": 14118.0,
+  "endMs": 14350.0,
+  "timestampMs": 14234.0,
+  "confidence": 1
+ },
+ {
+  "text": " öde",
+  "startMs": 14408.0,
+  "endMs": 14849.0,
+  "timestampMs": 14628.5,
+  "confidence": 1
+ },
+ {
+  "text": " bin",
+  "startMs": 15174.0,
+  "endMs": 15406.0,
+  "timestampMs": 15290.0,
+  "confidence": 1
+ },
+ {
+  "text": " dokuz",
+  "startMs": 15453.0,
+  "endMs": 15778.0,
+  "timestampMs": 15615.5,
+  "confidence": 1
+ },
+ {
+  "text": " yüz",
+  "startMs": 15824.0,
+  "endMs": 15964.0,
+  "timestampMs": 15894.0,
+  "confidence": 1
+ },
+ {
+  "text": " doksan",
+  "startMs": 16010.0,
+  "endMs": 16370.0,
+  "timestampMs": 16190.0,
+  "confidence": 1
+ },
+ {
+  "text": " dokuz",
+  "startMs": 16428.0,
+  "endMs": 16718.0,
+  "timestampMs": 16573.0,
+  "confidence": 1
+ },
+ {
+  "text": " lira",
+  "startMs": 16753.0,
+  "endMs": 17125.0,
+  "timestampMs": 16939.0,
+  "confidence": 1,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Zephira'da",
+  "startMs": 17403.0,
+  "endMs": 17937.0,
+  "timestampMs": 17670.0,
+  "confidence": 1
+ },
+ {
+  "text": " şimdi",
+  "startMs": 18019.0,
+  "endMs": 18286.0,
+  "timestampMs": 18152.5,
+  "confidence": 1
+ },
+ {
+  "text": " keşfet",
+  "startMs": 18321.0,
+  "endMs": 19087.0,
+  "timestampMs": 18704.0,
+  "confidence": 1,
+  "pageBreakAfter": true
+ }
+]

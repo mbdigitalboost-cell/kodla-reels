@@ -1,0 +1,117 @@
+[
+ {
+  "text": "Bu",
+  "startMs": 0.0,
+  "endMs": 186.0,
+  "timestampMs": 93.0,
+  "confidence": 1
+ },
+ {
+  "text": " sadece",
+  "startMs": 244.0,
+  "endMs": 592.0,
+  "timestampMs": 418.0,
+  "confidence": 1
+ },
+ {
+  "text": " bir",
+  "startMs": 650.0,
+  "endMs": 766.0,
+  "timestampMs": 708.0,
+  "confidence": 1
+ },
+ {
+  "text": " termos",
+  "startMs": 824.0,
+  "endMs": 1242.0,
+  "timestampMs": 1033.0,
+  "confidence": 1
+ },
+ {
+  "text": " değil",
+  "startMs": 1300.0,
+  "endMs": 1614.0,
+  "timestampMs": 1457.0,
+  "confidence": 1,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Floriva'nın",
+  "startMs": 1858.0,
+  "endMs": 2380.0,
+  "timestampMs": 2119.0,
+  "confidence": 1
+ },
+ {
+  "text": " çiçek",
+  "startMs": 2426.0,
+  "endMs": 2717.0,
+  "timestampMs": 2571.5,
+  "confidence": 1
+ },
+ {
+  "text": " desenli",
+  "startMs": 2775.0,
+  "endMs": 3170.0,
+  "timestampMs": 2972.5,
+  "confidence": 1
+ },
+ {
+  "text": " tasarımı",
+  "startMs": 3228.0,
+  "endMs": 3785.0,
+  "timestampMs": 3506.5,
+  "confidence": 1
+ },
+ {
+  "text": " içeceğini",
+  "startMs": 4029.0,
+  "endMs": 4516.0,
+  "timestampMs": 4272.5,
+  "confidence": 1
+ },
+ {
+  "text": " saatlerce",
+  "startMs": 4563.0,
+  "endMs": 5132.0,
+  "timestampMs": 4847.5,
+  "confidence": 1
+ },
+ {
+  "text": " sıcak",
+  "startMs": 5178.0,
+  "endMs": 5457.0,
+  "timestampMs": 5317.5,
+  "confidence": 1
+ },
+ {
+  "text": " tutar",
+  "startMs": 5503.0,
+  "endMs": 5898.0,
+  "timestampMs": 5700.5,
+  "confidence": 1,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Şimdi",
+  "startMs": 6177.0,
+  "endMs": 6513.0,
+  "timestampMs": 6345.0,
+  "confidence": 1
+ },
+ {
+  "text": " Floriva'da",
+  "startMs": 6571.0,
+  "endMs": 7047.0,
+  "timestampMs": 6809.0,
+  "confidence": 1
+ },
+ {
+  "text": " keşfet",
+  "startMs": 7094.0,
+  "endMs": 7895.0,
+  "timestampMs": 7494.5,
+  "confidence": 1,
+  "pageBreakAfter": true
+ }
+]
