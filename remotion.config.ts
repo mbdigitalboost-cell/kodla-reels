@@ -11,3 +11,5 @@ Config.setRspack(true);
 Config.setVideoImageFormat("jpeg");
 Config.setOverwriteOutput(true);
 Config.setDefaultPremountInSeconds(2);
+Config.setBrowserExecutable("/usr/bin/google-chrome");
+Config.setChromiumOpenGlRenderer("angle-egl");
