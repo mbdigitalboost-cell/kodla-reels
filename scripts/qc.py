@@ -65,6 +65,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("video")
     ap.add_argument("--master", action="store_true")
+    ap.add_argument("--draft", action="store_true", help="yarı boyut taslak: boyut kontrolünü atla")
     a = ap.parse_args()
     src = pathlib.Path(a.video)
     info = probe(src)
@@ -80,7 +81,8 @@ def main():
     num, den = map(int, v["r_frame_rate"].split("/"))
     fps = num / den
     checks = []
-    checks.append(("Boyut 1080x1920", v["width"] == 1080 and v["height"] == 1920, f"{v['width']}x{v['height']}"))
+    if not a.draft:
+        checks.append(("Boyut 1080x1920", v["width"] == 1080 and v["height"] == 1920, f"{v['width']}x{v['height']}"))
     checks.append(("30 fps", abs(fps - 30) < 0.01, f"{fps:.2f}"))
     checks.append(("Süre 5-90 sn", 5 <= dur <= 90, f"{dur:.1f} sn"))
 

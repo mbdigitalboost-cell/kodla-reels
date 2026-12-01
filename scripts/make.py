@@ -108,7 +108,7 @@ def main():
         cmd.append(f"--scale={a.scale}")
     sh(cmd)
 
-    sh(["python3", "scripts/qc.py", str(out), "--master"], check_ok=True)
+    sh(["python3", "scripts/qc.py", str(out), "--master"] + (["--draft"] if a.scale != 1.0 else []), check_ok=True)
     scene_sheet(a.video, sbp, vdir, out)
 
 
